@@ -61,7 +61,3 @@ if st.button("🔍 Predict Disease"):
         # Display result
         st.success(f"### 🧬 Predicted Disease: **{prediction}**")
         st.markdown("This prediction is based on symptom analysis using a trained machine learning model. Please consult a doctor for confirmation.")
-
-# --- Footer ---
-st.markdown("---")
-st.caption("© 2025 Disease Prediction System | Developed for Educational and Research Purposes Only")
